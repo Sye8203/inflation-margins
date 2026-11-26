@@ -1,0 +1,25 @@
+company,entity,tag,rows,first_end,last_end
+Walmart,Walmart Inc.,Revenues,293,2008-01-31,2026-07-31
+Walmart,Walmart Inc.,RevenueFromContractWithCustomerExcludingAssessedTax,120,2017-01-31,2026-07-31
+Walmart,Walmart Inc.,SalesRevenueNet,189,2008-01-31,2018-07-31
+Walmart,Walmart Inc.,OperatingIncomeLoss,229,2008-01-31,2026-07-31
+Walmart,Walmart Inc.,CostOfRevenue,309,2008-01-31,2026-07-31
+PG,PROCTER & GAMBLE Co,Revenues,136,2012-06-30,2026-09-30
+PG,PROCTER & GAMBLE Co,SalesRevenueNet,236,2007-06-30,2018-06-30
+PG,PROCTER & GAMBLE Co,OperatingIncomeLoss,369,2007-06-30,2026-09-30
+PG,PROCTER & GAMBLE Co,CostOfGoodsAndServicesSold,109,2017-06-30,2026-09-30
+HomeDepot,"HOME DEPOT, INC.",Revenues,21,2008-02-03,2010-10-31
+HomeDepot,"HOME DEPOT, INC.",RevenueFromContractWithCustomerExcludingAssessedTax,124,2017-01-29,2026-11-01
+HomeDepot,"HOME DEPOT, INC.",SalesRevenueNet,175,2009-02-01,2018-07-29
+HomeDepot,"HOME DEPOT, INC.",OperatingIncomeLoss,232,2008-02-03,2026-11-01
+HomeDepot,"HOME DEPOT, INC.",GrossProfit,320,2008-02-03,2026-11-01
+HomeDepot,"HOME DEPOT, INC.",CostOfRevenue,232,2008-02-03,2026-11-01
+Delta,"DELTA AIR LINES, INC.",Revenues,151,2009-12-31,2018-12-31
+Delta,"DELTA AIR LINES, INC.",RevenueFromContractWithCustomerExcludingAssessedTax,120,2016-12-31,2026-09-30
+Delta,"DELTA AIR LINES, INC.",OperatingIncomeLoss,296,2008-12-31,2026-09-30
+Apple,Apple Inc.,Revenues,11,2016-09-24,2018-09-29
+Apple,Apple Inc.,RevenueFromContractWithCustomerExcludingAssessedTax,120,2017-09-30,2026-09-26
+Apple,Apple Inc.,SalesRevenueNet,210,2007-09-29,2018-06-30
+Apple,Apple Inc.,OperatingIncomeLoss,237,2007-09-29,2026-09-26
+Apple,Apple Inc.,GrossProfit,341,2007-09-29,2026-09-26
+Apple,Apple Inc.,CostOfGoodsAndServicesSold,237,2007-09-29,2026-09-26
