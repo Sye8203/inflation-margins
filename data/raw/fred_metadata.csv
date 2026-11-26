@@ -1,0 +1,3 @@
+id,title,units,frequency,observation_start,observation_end,last_updated
+T10YIE,10-Year Breakeven Inflation Rate,Percent,Daily,2003-01-02,2026-11-25,2026-11-25 16:04:36-06
+CPIAUCSL,Consumer Price Index for All Urban Consumers: All Items in U.S. City Average,Index 1982-1984=100,Monthly,1947-01-01,2026-10-01,2026-11-10 08:12:46-06

@@ -1,0 +1,143 @@
+---
+title: "T10YIE"
+output: html_notebook
+---
+
+## When Inflation surged, which kinds of companies kept their profit margins and which lost them?
+
+1. Exploring the dataset from FRED
+
+```{r}
+library(readr)
+library(tidyverse)
+T10YIE <- read_csv("T10YIE.csv")
+glimpse(T10YIE)
+```
+
+```{r}
+library(fredr)
+fredr(series_id = "T10YIE", observation_start = as.Date("2015-01-01"))
+```
+
+```{r}
+raw |>
+  group_by(series_id) |>
+  summarise(first = min(date), last = max(date),
+            n = n(), missing = sum(is.na(value)))
+```
+
+```{r}
+cpi <- raw |> filter(series_id == "CPIAUCSL") |> select(date, cpi = value)
+
+cpi_yoy <- cpi |>
+  left_join(
+    cpi |> transmute(date = date %m+% years(1), cpi_prev = cpi),
+    by = "date"
+  ) |>
+  mutate(yoy = (cpi / cpi_prev - 1) * 100) |>
+  filter(date >= as.Date("2015-01-01"))
+
+raw |> filter(series_id == "CPIAUCSL", is.na(value))
+```
+
+**CPI for October 2025 was not published by BLS because of the federal government shutdown, so year-over-year inflation is undefined for October 2025 and October 2026. These months are left blank, not estimated." And in the chart caption: "Gaps = months with no published CPI index.**
+
+**https://www.bls.gov/cpi/additional-resources/2025-federal-government-shutdown-impact-cpi-faq.htm**
+
+```{r}
+be_monthly <- raw |>
+  filter(series_id == "T10YIE") |>
+  mutate(date = floor_date(date, "month")) |>
+  group_by(date) |>
+  summarise(breakeven = mean(value, na.rm = TRUE), .groups = "drop")
+```
+
+
+```{r expectation vs. actual inflation}
+chart1 <- cpi_yoy |>
+  select(date, cpi_yoy = yoy) |>
+  inner_join(be_monthly, by = "date") |>
+  pivot_longer(c(cpi_yoy, breakeven),
+               names_to = "measure", values_to = "pct")
+
+ggplot(chart1, aes(date, pct, color = measure)) +
+  geom_line(linewidth = 1, na.rm = TRUE) +
+  scale_color_manual(values = c(cpi_yoy = "#d62728", breakeven = "#1f77b4"),
+                     labels = c(cpi_yoy = "Actual inflation (CPI, YoY)",
+                                breakeven = "Expected 10-yr inflation")) +
+  labs(title = "Title goes here once you see the shape",
+       x = NULL, y = "Percent", color = NULL,
+       caption = "Source: FRED (CPIAUCSL, T10YIE). CPI gap = month not published.") +
+  theme_minimal() +
+  theme(legend.position = "top")
+```
+
+```{r}
+chart1 |> filter(is.na(pct))     # should show only the two CPI gap months
+chart1 |> count(measure)         # both measures should have similar row counts
+```
+
+```{r}
+chart1 |>
+  filter(measure == "cpi_yoy", pct > 4) |>
+  pull(date)
+
+#surge = the contiguous run of months with CPI year-over-year above 4%.
+```
+
+
+```{r}
+source("R_02_sec_functions.R")
+
+ciks <- c(Walmart = 104169, PG = 80424, HomeDepot = 354950,
+          Delta = 27904, Apple = 320193)
+
+candidates <- c("Revenues",
+                "RevenueFromContractWithCustomerExcludingAssessedTax",
+                "SalesRevenueNet", "OperatingIncomeLoss",
+                "GrossProfit", "CostOfRevenue", "CostOfGoodsAndServicesSold")
+
+audit <- imap(ciks, \(cik, name) {
+  f <- get_facts(cik)
+  tibble(company = name, entity = f$entityName,
+         tag = candidates) |>
+    mutate(rows = map_int(tag, \(t) nrow(extract_tag(f, t) %||% tibble())),
+           latest = map(tag, \(t) max(extract_tag(f, t)$end, na.rm = TRUE)) |> 
+                    map_chr(\(d) as.character(d)))
+}) |> list_rbind()
+
+audit |> filter(rows > 0) |> print(n = Inf)
+```
+
+```{r}
+audit <- imap(ciks, \(cik, name) {
+  f <- get_facts(cik)
+  map(candidates, \(t) {
+    d <- extract_tag(f, t)
+    if (is.null(d)) return(NULL)
+    tibble(company = name, entity = f$entityName, tag = t,
+           rows = nrow(d), first_end = min(d$end), last_end = max(d$end))
+  }) |> list_rbind()
+}) |> list_rbind()
+
+print(audit, n = Inf, width = Inf)
+write_csv(audit, "data/clean/tag_audit.csv")
+```
+
+```{r}
+# Any quarter-end date appearing more than once for a company?
+margins |> count(company, end) |> filter(n > 1)
+
+# Spacing between consecutive quarters (should be ~91 days)
+margins |>
+  group_by(company) |> arrange(end, .by_group = TRUE) |>
+  mutate(gap = as.integer(end - lag(end))) |>
+  filter(gap < 80 | gap > 105) |>
+  print(n = Inf)
+```
+
+
+
+
+
+
