@@ -1,0 +1,91 @@
+ticker,name,sector,cik,draw_order
+CHTR,Charter Communications,Communication Services,1091667,1
+DIS,Walt Disney Company (The),Communication Services,1744489,2
+RDDT,Reddit,Communication Services,1713445,3
+TTWO,Take-Two Interactive,Communication Services,946581,4
+GOOGL,Alphabet Inc. (Class A),Communication Services,1652044,5
+T,AT&T,Communication Services,732717,6
+TMUS,T-Mobile US,Communication Services,1283699,7
+CMCSA,Comcast,Communication Services,1166691,8
+LYV,Live Nation Entertainment,Communication Services,1335258,9
+TKO,TKO Group Holdings,Communication Services,1973266,10
+ULTA,Ulta Beauty,Consumer Discretionary,1403568,1
+NKE,"Nike, Inc.",Consumer Discretionary,320187,2
+LOW,Lowe's,Consumer Discretionary,60667,3
+TSCO,Tractor Supply,Consumer Discretionary,916365,4
+BKNG,Booking Holdings,Consumer Discretionary,1075531,5
+BBY,Best Buy,Consumer Discretionary,764478,6
+NCLH,Norwegian Cruise Line Holdings,Consumer Discretionary,1513761,7
+LEN,Lennar,Consumer Discretionary,920760,8
+GM,General Motors,Consumer Discretionary,1467858,9
+DECK,Deckers Brands,Consumer Discretionary,910521,10
+BG,Bunge Global,Consumer Staples,1996862,1
+KMB,Kimberly-Clark,Consumer Staples,55785,2
+KHC,Kraft Heinz,Consumer Staples,1637459,3
+ADM,Archer Daniels Midland,Consumer Staples,7084,4
+HSY,Hershey Company (The),Consumer Staples,47111,5
+PEP,PepsiCo,Consumer Staples,77476,6
+DG,Dollar General,Consumer Staples,29534,7
+COST,Costco,Consumer Staples,909832,8
+PG,Procter & Gamble,Consumer Staples,80424,9
+SYY,Sysco,Consumer Staples,96021,10
+TPL,Texas Pacific Land Corporation,Energy,1811074,1
+MPC,Marathon Petroleum,Energy,1510295,2
+EXE,Expand Energy,Energy,895126,3
+TRGP,Targa Resources,Energy,1389170,4
+OKE,Oneok,Energy,1039684,5
+BKR,Baker Hughes,Energy,1701605,6
+WMB,Williams Companies,Energy,107263,7
+KMI,Kinder Morgan,Energy,1506307,8
+EQT,EQT Corporation,Energy,33213,9
+CVX,Chevron Corporation,Energy,93410,10
+HSIC,Henry Schein,Health Care,1000228,1
+GILD,Gilead Sciences,Health Care,882095,2
+HCA,HCA Healthcare,Health Care,860730,3
+HUM,Humana,Health Care,49071,4
+BIIB,Biogen,Health Care,875045,5
+ILMN,"Illumina, Inc.",Health Care,1110803,6
+BSX,Boston Scientific,Health Care,885725,7
+RMD,ResMed,Health Care,943819,8
+UNH,UnitedHealth Group,Health Care,731766,9
+CI,Cigna,Health Care,1739940,10
+AME,Ametek,Industrials,1037868,1
+NOC,Northrop Grumman,Industrials,1133421,2
+PWR,Quanta Services,Industrials,1050915,3
+CTAS,Cintas,Industrials,723254,4
+ETN,Eaton Corporation,Industrials,1551182,5
+VRSK,Verisk Analytics,Industrials,1442145,6
+EMR,Emerson Electric,Industrials,32604,7
+GWW,W. W. Grainger,Industrials,277135,8
+LHX,L3Harris,Industrials,202058,9
+IR,Ingersoll Rand,Industrials,1699150,10
+AVGO,Broadcom,Information Technology,1730168,1
+INTC,Intel,Information Technology,50863,2
+APH,Amphenol,Information Technology,820313,3
+Q,Qnity Electronics,Information Technology,2058873,4
+COHR,Coherent Corp.,Information Technology,820318,5
+DDOG,Datadog,Information Technology,1561550,6
+ON,ON Semiconductor,Information Technology,1097864,7
+AMAT,Applied Materials,Information Technology,6951,8
+FLEX,Flex Ltd.,Information Technology,866374,9
+PLTR,Palantir Technologies,Information Technology,1321655,10
+AMCR,Amcor,Materials,1748790,1
+SHW,Sherwin-Williams,Materials,89800,2
+CRH,CRH plc,Materials,849395,3
+BALL,Ball Corporation,Materials,9389,4
+STLD,Steel Dynamics,Materials,1022671,5
+LYB,LyondellBasell,Materials,1489393,6
+NEM,Newmont,Materials,1164727,7
+APD,Air Products,Materials,2969,8
+ALB,Albemarle Corporation,Materials,915913,9
+CF,CF Industries,Materials,1324404,10
+ETR,Entergy,Utilities,65984,1
+AEP,American Electric Power,Utilities,4904,2
+WEC,WEC Energy Group,Utilities,783325,3
+EVRG,Evergy,Utilities,1711269,4
+VST,Vistra Corp.,Utilities,1692819,5
+NRG,NRG Energy,Utilities,1013871,6
+ED,Consolidated Edison,Utilities,1047862,7
+ATO,Atmos Energy,Utilities,731802,8
+CNP,CenterPoint Energy,Utilities,1130310,9
+NI,NiSource,Utilities,1111711,10
