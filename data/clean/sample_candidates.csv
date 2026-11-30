@@ -1,91 +1,381 @@
-ticker,name,sector,cik,draw_order
-CHTR,Charter Communications,Communication Services,1091667,1
-DIS,Walt Disney Company (The),Communication Services,1744489,2
-RDDT,Reddit,Communication Services,1713445,3
-TTWO,Take-Two Interactive,Communication Services,946581,4
-GOOGL,Alphabet Inc. (Class A),Communication Services,1652044,5
-T,AT&T,Communication Services,732717,6
-TMUS,T-Mobile US,Communication Services,1283699,7
-CMCSA,Comcast,Communication Services,1166691,8
-LYV,Live Nation Entertainment,Communication Services,1335258,9
-TKO,TKO Group Holdings,Communication Services,1973266,10
-ULTA,Ulta Beauty,Consumer Discretionary,1403568,1
-NKE,"Nike, Inc.",Consumer Discretionary,320187,2
-LOW,Lowe's,Consumer Discretionary,60667,3
-TSCO,Tractor Supply,Consumer Discretionary,916365,4
-BKNG,Booking Holdings,Consumer Discretionary,1075531,5
-BBY,Best Buy,Consumer Discretionary,764478,6
-NCLH,Norwegian Cruise Line Holdings,Consumer Discretionary,1513761,7
-LEN,Lennar,Consumer Discretionary,920760,8
-GM,General Motors,Consumer Discretionary,1467858,9
-DECK,Deckers Brands,Consumer Discretionary,910521,10
-BG,Bunge Global,Consumer Staples,1996862,1
-KMB,Kimberly-Clark,Consumer Staples,55785,2
-KHC,Kraft Heinz,Consumer Staples,1637459,3
-ADM,Archer Daniels Midland,Consumer Staples,7084,4
-HSY,Hershey Company (The),Consumer Staples,47111,5
-PEP,PepsiCo,Consumer Staples,77476,6
-DG,Dollar General,Consumer Staples,29534,7
-COST,Costco,Consumer Staples,909832,8
-PG,Procter & Gamble,Consumer Staples,80424,9
-SYY,Sysco,Consumer Staples,96021,10
-TPL,Texas Pacific Land Corporation,Energy,1811074,1
-MPC,Marathon Petroleum,Energy,1510295,2
-EXE,Expand Energy,Energy,895126,3
-TRGP,Targa Resources,Energy,1389170,4
-OKE,Oneok,Energy,1039684,5
-BKR,Baker Hughes,Energy,1701605,6
-WMB,Williams Companies,Energy,107263,7
-KMI,Kinder Morgan,Energy,1506307,8
-EQT,EQT Corporation,Energy,33213,9
-CVX,Chevron Corporation,Energy,93410,10
-HSIC,Henry Schein,Health Care,1000228,1
-GILD,Gilead Sciences,Health Care,882095,2
-HCA,HCA Healthcare,Health Care,860730,3
-HUM,Humana,Health Care,49071,4
-BIIB,Biogen,Health Care,875045,5
-ILMN,"Illumina, Inc.",Health Care,1110803,6
-BSX,Boston Scientific,Health Care,885725,7
-RMD,ResMed,Health Care,943819,8
-UNH,UnitedHealth Group,Health Care,731766,9
-CI,Cigna,Health Care,1739940,10
-AME,Ametek,Industrials,1037868,1
-NOC,Northrop Grumman,Industrials,1133421,2
-PWR,Quanta Services,Industrials,1050915,3
-CTAS,Cintas,Industrials,723254,4
-ETN,Eaton Corporation,Industrials,1551182,5
-VRSK,Verisk Analytics,Industrials,1442145,6
-EMR,Emerson Electric,Industrials,32604,7
-GWW,W. W. Grainger,Industrials,277135,8
-LHX,L3Harris,Industrials,202058,9
-IR,Ingersoll Rand,Industrials,1699150,10
-AVGO,Broadcom,Information Technology,1730168,1
-INTC,Intel,Information Technology,50863,2
-APH,Amphenol,Information Technology,820313,3
-Q,Qnity Electronics,Information Technology,2058873,4
-COHR,Coherent Corp.,Information Technology,820318,5
-DDOG,Datadog,Information Technology,1561550,6
-ON,ON Semiconductor,Information Technology,1097864,7
-AMAT,Applied Materials,Information Technology,6951,8
-FLEX,Flex Ltd.,Information Technology,866374,9
-PLTR,Palantir Technologies,Information Technology,1321655,10
-AMCR,Amcor,Materials,1748790,1
-SHW,Sherwin-Williams,Materials,89800,2
-CRH,CRH plc,Materials,849395,3
-BALL,Ball Corporation,Materials,9389,4
-STLD,Steel Dynamics,Materials,1022671,5
-LYB,LyondellBasell,Materials,1489393,6
-NEM,Newmont,Materials,1164727,7
-APD,Air Products,Materials,2969,8
-ALB,Albemarle Corporation,Materials,915913,9
-CF,CF Industries,Materials,1324404,10
-ETR,Entergy,Utilities,65984,1
-AEP,American Electric Power,Utilities,4904,2
-WEC,WEC Energy Group,Utilities,783325,3
-EVRG,Evergy,Utilities,1711269,4
-VST,Vistra Corp.,Utilities,1692819,5
-NRG,NRG Energy,Utilities,1013871,6
-ED,Consolidated Edison,Utilities,1047862,7
-ATO,Atmos Energy,Utilities,731802,8
-CNP,CenterPoint Energy,Utilities,1130310,9
-NI,NiSource,Utilities,1111711,10
+ticker,name,sector,cik,sub_industry,draw_order
+CHTR,Charter Communications,Communication Services,1091667,Cable & Satellite,1
+DIS,Walt Disney Company (The),Communication Services,1744489,Movies & Entertainment,2
+RDDT,Reddit,Communication Services,1713445,Interactive Media & Services,3
+TTWO,Take-Two Interactive,Communication Services,946581,Interactive Home Entertainment,4
+GOOGL,Alphabet Inc. (Class A),Communication Services,1652044,Interactive Media & Services,5
+T,AT&T,Communication Services,732717,Integrated Telecommunication Services,6
+TMUS,T-Mobile US,Communication Services,1283699,Wireless Telecommunication Services,7
+CMCSA,Comcast,Communication Services,1166691,Cable & Satellite,8
+LYV,Live Nation Entertainment,Communication Services,1335258,Movies & Entertainment,9
+TKO,TKO Group Holdings,Communication Services,1973266,Movies & Entertainment,10
+ECHO,EchoStar,Communication Services,1415404,Wireless Telecommunication Services,11
+OMC,Omnicom Group,Communication Services,29989,Advertising,12
+NFLX,Netflix,Communication Services,1065280,Movies & Entertainment,13
+SKYD,Skydance,Communication Services,2041610,Movies & Entertainment,14
+META,Meta Platforms,Communication Services,1326801,Interactive Media & Services,15
+VZ,Verizon,Communication Services,732712,Integrated Telecommunication Services,16
+NWSA,News Corp (Class A),Communication Services,1564708,Publishing,17
+APP,AppLovin,Communication Services,1751008,Advertising,18
+FOXA,Fox Corporation (Class A),Communication Services,1754301,Broadcasting,19
+GPC,Genuine Parts Company,Consumer Discretionary,40987,Distributors,1
+ORLY,O'Reilly Automotive,Consumer Discretionary,898173,Automotive Retail,2
+EBAY,eBay Inc.,Consumer Discretionary,1065088,Broadline Retail,3
+YUM,Yum! Brands,Consumer Discretionary,1041061,Restaurants,4
+LEN,Lennar,Consumer Discretionary,920760,Homebuilding,5
+F,Ford Motor Company,Consumer Discretionary,37996,Automobile Manufacturers,6
+DPZ,Domino's,Consumer Discretionary,1286681,Restaurants,7
+TJX,TJX Companies,Consumer Discretionary,109198,Apparel Retail,8
+NKE,"Nike, Inc.",Consumer Discretionary,320187,"Apparel, Accessories & Luxury Goods",9
+HD,Home Depot (The),Consumer Discretionary,354950,Home Improvement Retail,10
+RL,Ralph Lauren Corporation,Consumer Discretionary,1037038,"Apparel, Accessories & Luxury Goods",11
+GM,General Motors,Consumer Discretionary,1467858,Automobile Manufacturers,12
+PHM,PulteGroup,Consumer Discretionary,822416,Homebuilding,13
+TPR,"Tapestry, Inc.",Consumer Discretionary,1116132,"Apparel, Accessories & Luxury Goods",14
+ULTA,Ulta Beauty,Consumer Discretionary,1403568,Other Specialty Retail,15
+SBUX,Starbucks,Consumer Discretionary,829224,Restaurants,16
+ROST,Ross Stores,Consumer Discretionary,745732,Apparel Retail,17
+DASH,DoorDash,Consumer Discretionary,1792789,Specialized Consumer Services,18
+GRMN,Garmin,Consumer Discretionary,1121788,Consumer Electronics,19
+TSCO,Tractor Supply,Consumer Discretionary,916365,Other Specialty Retail,20
+MCD,McDonald's,Consumer Discretionary,63908,Restaurants,21
+BBY,Best Buy,Consumer Discretionary,764478,Computer & Electronics Retail,22
+CMG,Chipotle Mexican Grill,Consumer Discretionary,1058090,Restaurants,23
+TSLA,"Tesla, Inc.",Consumer Discretionary,1318605,Automobile Manufacturers,24
+DHI,D. R. Horton,Consumer Discretionary,882184,Homebuilding,25
+NVR,"NVR, Inc.",Consumer Discretionary,906163,Homebuilding,26
+HAS,Hasbro,Consumer Discretionary,46080,Leisure Products,27
+DECK,Deckers Brands,Consumer Discretionary,910521,Footwear,28
+CVNA,Carvana,Consumer Discretionary,1690820,Automotive Retail,29
+LOW,Lowe's,Consumer Discretionary,60667,Home Improvement Retail,30
+AZO,AutoZone,Consumer Discretionary,866787,Automotive Retail,31
+LULU,Lululemon Athletica,Consumer Discretionary,1397187,"Apparel, Accessories & Luxury Goods",32
+DRI,Darden Restaurants,Consumer Discretionary,940944,Restaurants,33
+APTV,Aptiv,Consumer Discretionary,1521332,Automotive Parts & Equipment,34
+WSM,"Williams-Sonoma, Inc.",Consumer Discretionary,719955,Homefurnishing Retail,35
+AMZN,Amazon,Consumer Discretionary,1018724,Broadline Retail,36
+CASY,Casey's,Consumer Staples,726958,Food Retail,1
+MNST,Monster Beverage,Consumer Staples,865752,Soft Drinks & Non-alcoholic Beverages,2
+HRL,Hormel Foods,Consumer Staples,48465,Packaged Foods & Meats,3
+KHC,Kraft Heinz,Consumer Staples,1637459,Packaged Foods & Meats,4
+KDP,Keurig Dr Pepper,Consumer Staples,1418135,Soft Drinks & Non-alcoholic Beverages,5
+EL,Estée Lauder Companies (The),Consumer Staples,1001250,Personal Care Products,6
+KMB,Kimberly-Clark,Consumer Staples,55785,Household Products,7
+CLX,Clorox,Consumer Staples,21076,Household Products,8
+PG,Procter & Gamble,Consumer Staples,80424,Personal Care Products,9
+KO,Coca-Cola Company (The),Consumer Staples,21344,Soft Drinks & Non-alcoholic Beverages,10
+MO,Altria,Consumer Staples,764180,Tobacco,11
+KR,Kroger,Consumer Staples,56873,Food Retail,12
+BF.B,Brown–Forman,Consumer Staples,14693,Distillers & Vintners,13
+PM,Philip Morris International,Consumer Staples,1413329,Tobacco,14
+WMT,Walmart,Consumer Staples,104169,Consumer Staples Merchandise Retail,15
+PEP,PepsiCo,Consumer Staples,77476,Soft Drinks & Non-alcoholic Beverages,16
+SJM,J.M. Smucker Company (The),Consumer Staples,91419,Packaged Foods & Meats,17
+MDLZ,Mondelez International,Consumer Staples,1103982,Packaged Foods & Meats,18
+HSY,Hershey Company (The),Consumer Staples,47111,Packaged Foods & Meats,19
+ADM,Archer Daniels Midland,Consumer Staples,7084,Agricultural Products & Services,20
+CHD,Church & Dwight,Consumer Staples,313927,Household Products,21
+BG,Bunge Global,Consumer Staples,1996862,Agricultural Products & Services,22
+DG,Dollar General,Consumer Staples,29534,Consumer Staples Merchandise Retail,23
+COST,Costco,Consumer Staples,909832,Consumer Staples Merchandise Retail,24
+DLTR,Dollar Tree,Consumer Staples,935703,Consumer Staples Merchandise Retail,25
+GIS,General Mills,Consumer Staples,40704,Packaged Foods & Meats,26
+CL,Colgate-Palmolive,Consumer Staples,21665,Household Products,27
+STZ,Constellation Brands,Consumer Staples,16918,Distillers & Vintners,28
+SYY,Sysco,Consumer Staples,96021,Food Distributors,29
+TGT,Target Corporation,Consumer Staples,27419,Consumer Staples Merchandise Retail,30
+VYLR,Vylor,Consumer Staples,2128626,Agricultural Products & Services,31
+MKC,McCormick & Company,Consumer Staples,63754,Packaged Foods & Meats,32
+TSN,Tyson Foods,Consumer Staples,100493,Packaged Foods & Meats,33
+EOG,EOG Resources,Energy,821189,Oil & Gas Exploration & Production,1
+HAL,Halliburton,Energy,45012,Oil & Gas Equipment & Services,2
+SLB,Schlumberger,Energy,87347,Oil & Gas Equipment & Services,3
+PSX,Phillips 66,Energy,1534701,Oil & Gas Refining & Marketing,4
+TPL,Texas Pacific Land Corporation,Energy,1811074,Oil & Gas Exploration & Production,5
+BKR,Baker Hughes,Energy,1701605,Oil & Gas Equipment & Services,6
+WMB,Williams Companies,Energy,107263,Oil & Gas Storage & Transportation,7
+CVX,Chevron Corporation,Energy,93410,Integrated Oil & Gas,8
+EQT,EQT Corporation,Energy,33213,Oil & Gas Exploration & Production,9
+EXE,Expand Energy,Energy,895126,Oil & Gas Exploration & Production,10
+APA,APA Corporation,Energy,1841666,Oil & Gas Exploration & Production,11
+TRGP,Targa Resources,Energy,1389170,Oil & Gas Storage & Transportation,12
+OKE,Oneok,Energy,1039684,Oil & Gas Storage & Transportation,13
+FANG,Diamondback Energy,Energy,1539838,Oil & Gas Exploration & Production,14
+VLO,Valero Energy,Energy,1035002,Oil & Gas Refining & Marketing,15
+DVN,Devon Energy,Energy,1090012,Oil & Gas Exploration & Production,16
+OXY,Occidental Petroleum,Energy,797468,Oil & Gas Exploration & Production,17
+COP,ConocoPhillips,Energy,1163165,Oil & Gas Exploration & Production,18
+MPC,Marathon Petroleum,Energy,1510295,Oil & Gas Refining & Marketing,19
+XOM,ExxonMobil,Energy,2115436,Integrated Oil & Gas,20
+KMI,Kinder Morgan,Energy,1506307,Oil & Gas Storage & Transportation,21
+GEHC,GE HealthCare,Health Care,1932393,Health Care Equipment,1
+WAT,Waters Corporation,Health Care,1000697,Life Sciences Tools & Services,2
+CAH,Cardinal Health,Health Care,721371,Health Care Distributors,3
+ABT,Abbott Laboratories,Health Care,1800,Health Care Equipment,4
+ISRG,Intuitive Surgical,Health Care,1035267,Health Care Equipment,5
+EW,Edwards Lifesciences,Health Care,1099800,Health Care Equipment,6
+ILMN,"Illumina, Inc.",Health Care,1110803,Life Sciences Tools & Services,7
+VEEV,Veeva Systems,Health Care,1393052,Health Care Technology,8
+DXCM,Dexcom,Health Care,1093557,Health Care Equipment,9
+IDXX,Idexx Laboratories,Health Care,874716,Health Care Equipment,10
+UHS,Universal Health Services,Health Care,352915,Health Care Facilities,11
+REGN,Regeneron Pharmaceuticals,Health Care,872589,Biotechnology,12
+IQV,IQVIA,Health Care,1478242,Life Sciences Tools & Services,13
+CNC,Centene Corporation,Health Care,1071739,Managed Health Care,14
+TMO,Thermo Fisher Scientific,Health Care,97745,Life Sciences Tools & Services,15
+MRNA,Moderna,Health Care,1682852,Biotechnology,16
+LLY,Lilly (Eli),Health Care,59478,Pharmaceuticals,17
+DVA,DaVita,Health Care,927066,Health Care Services,18
+STE,Steris,Health Care,1757898,Health Care Equipment,19
+BIIB,Biogen,Health Care,875045,Biotechnology,20
+ABBV,AbbVie,Health Care,1551152,Biotechnology,21
+SYK,Stryker Corporation,Health Care,310764,Health Care Equipment,22
+UNH,UnitedHealth Group,Health Care,731766,Managed Health Care,23
+DHR,Danaher Corporation,Health Care,313616,Life Sciences Tools & Services,24
+SOLV,Solventum,Health Care,1964738,Health Care Technology,25
+INCY,Incyte,Health Care,879169,Biotechnology,26
+MDT,Medtronic,Health Care,1613103,Health Care Equipment,27
+CRL,Charles River Laboratories,Health Care,1100682,Life Sciences Tools & Services,28
+MCK,McKesson,Health Care,927653,Health Care Distributors,29
+AMGN,Amgen,Health Care,318154,Biotechnology,30
+TECH,Bio-Techne,Health Care,842023,Life Sciences Tools & Services,31
+HUM,Humana,Health Care,49071,Managed Health Care,32
+ZBH,Zimmer Biomet,Health Care,1136869,Health Care Equipment,33
+RMD,ResMed,Health Care,943819,Health Care Equipment,34
+ELV,Elevance Health,Health Care,1156039,Managed Health Care,35
+CVS,CVS Health,Health Care,64803,Health Care Services,36
+GILD,Gilead Sciences,Health Care,882095,Biotechnology,37
+CI,Cigna,Health Care,1739940,Health Care Services,38
+BDX,Becton Dickinson,Health Care,10795,Health Care Equipment,39
+COR,Cencora,Health Care,1140859,Health Care Distributors,40
+HCA,HCA Healthcare,Health Care,860730,Health Care Facilities,41
+HSIC,Henry Schein,Health Care,1000228,Health Care Distributors,42
+BMY,Bristol Myers Squibb,Health Care,14272,Pharmaceuticals,43
+MTD,Mettler Toledo,Health Care,1037646,Life Sciences Tools & Services,44
+WST,West Pharmaceutical Services,Health Care,105770,Health Care Supplies,45
+COO,Cooper Companies (The),Health Care,711404,Health Care Supplies,46
+PFE,Pfizer,Health Care,78003,Pharmaceuticals,47
+JNJ,Johnson & Johnson,Health Care,200406,Pharmaceuticals,48
+VTRS,Viatris,Health Care,1792044,Pharmaceuticals,49
+BSX,Boston Scientific,Health Care,885725,Health Care Equipment,50
+VRTX,Vertex Pharmaceuticals,Health Care,875320,Biotechnology,51
+RVTY,Revvity,Health Care,31791,Health Care Equipment,52
+MRK,Merck & Co.,Health Care,310158,Pharmaceuticals,53
+LH,Labcorp,Health Care,920148,Health Care Services,54
+A,Agilent Technologies,Health Care,1090872,Life Sciences Tools & Services,55
+PODD,Insulet Corporation,Health Care,1145197,Health Care Equipment,56
+DGX,Quest Diagnostics,Health Care,1022079,Health Care Services,57
+ZTS,Zoetis,Health Care,1555280,Pharmaceuticals,58
+BAX,Baxter International,Health Care,10456,Health Care Equipment,59
+ALGN,Align Technology,Health Care,1097149,Health Care Supplies,60
+AOS,A. O. Smith,Industrials,91142,Building Products,1
+MMM,3M,Industrials,66740,Industrial Conglomerates,2
+GD,General Dynamics,Industrials,40533,Aerospace & Defense,3
+VRSK,Verisk Analytics,Industrials,1442145,Research & Consulting Services,4
+HUBB,Hubbell Incorporated,Industrials,48898,Industrial Machinery & Supplies & Components,5
+DD,DuPont,Industrials,1666700,Industrial Conglomerates,6
+IR,Ingersoll Rand,Industrials,1699150,Industrial Machinery & Supplies & Components,7
+NOC,Northrop Grumman,Industrials,1133421,Aerospace & Defense,8
+HWM,Howmet Aerospace,Industrials,4281,Aerospace & Defense,9
+ADP,Automatic Data Processing,Industrials,8670,Human Resource & Employment Services,10
+CSX,CSX Corporation,Industrials,277948,Rail Transportation,11
+PNR,Pentair,Industrials,77360,Industrial Machinery & Supplies & Components,12
+JCI,Johnson Controls,Industrials,833444,Building Products,13
+SNA,Snap-on,Industrials,91440,Industrial Machinery & Supplies & Components,14
+ROK,Rockwell Automation,Industrials,1024478,Electrical Components & Equipment,15
+DOV,Dover Corporation,Industrials,29905,Industrial Machinery & Supplies & Components,16
+BR,Broadridge Financial Solutions,Industrials,1383312,Data Processing & Outsourced Services,17
+TXT,Textron,Industrials,217346,Aerospace & Defense,18
+GE,GE Aerospace,Industrials,40545,Aerospace & Defense,19
+ITW,Illinois Tool Works,Industrials,49826,Industrial Machinery & Supplies & Components,20
+FERG,Ferguson Enterprises,Industrials,2011641,Trading Companies & Distributors,21
+LHX,L3Harris,Industrials,202058,Aerospace & Defense,22
+CMI,Cummins,Industrials,26172,Construction Machinery & Heavy Transportation Equipment,23
+J,Jacobs Solutions,Industrials,52988,Construction & Engineering,24
+OTIS,Otis Worldwide,Industrials,1781335,Industrial Machinery & Supplies & Components,25
+AXON,Axon Enterprise,Industrials,1069183,Aerospace & Defense,26
+NSC,Norfolk Southern,Industrials,702165,Rail Transportation,27
+BA,Boeing,Industrials,12927,Aerospace & Defense,28
+FDX,FedEx,Industrials,1048911,Air Freight & Logistics,29
+IEX,IDEX Corporation,Industrials,832101,Industrial Machinery & Supplies & Components,30
+PCAR,Paccar,Industrials,75362,Construction Machinery & Heavy Transportation Equipment,31
+CHRW,C.H. Robinson,Industrials,1043277,Air Freight & Logistics,32
+CTAS,Cintas,Industrials,723254,Diversified Support Services,33
+ETN,Eaton Corporation,Industrials,1551182,Electrical Components & Equipment,34
+HON,Honeywell Technologies,Industrials,773840,Industrial Conglomerates,35
+DE,Deere & Company,Industrials,315189,Agricultural & Farm Machinery,36
+PH,Parker Hannifin,Industrials,76334,Industrial Machinery & Supplies & Components,37
+FIX,Comfort Systems USA,Industrials,1035983,Construction & Engineering,38
+EME,Emcor,Industrials,105634,Construction & Engineering,39
+FAST,Fastenal,Industrials,815556,Trading Companies & Distributors,40
+RTX,RTX Corporation,Industrials,101829,Aerospace & Defense,41
+CPRT,Copart,Industrials,900075,Diversified Support Services,42
+GEV,GE Vernova,Industrials,1996810,Heavy Electrical Equipment,43
+LMT,Lockheed Martin,Industrials,936468,Aerospace & Defense,44
+UPS,United Parcel Service,Industrials,1090727,Air Freight & Logistics,45
+CAT,Caterpillar Inc.,Industrials,18230,Construction Machinery & Heavy Transportation Equipment,46
+ROL,"Rollins, Inc.",Industrials,84839,Environmental & Facilities Services,47
+XYL,Xylem Inc.,Industrials,1524472,Industrial Machinery & Supplies & Components,48
+TT,Trane Technologies,Industrials,1466258,Building Products,49
+AME,Ametek,Industrials,1037868,Electrical Components & Equipment,50
+FTV,Fortive,Industrials,1659166,Industrial Machinery & Supplies & Components,51
+FDXF,FedEx Freight,Industrials,2082247,Cargo Ground Transportation,52
+URI,United Rentals,Industrials,1067701,Trading Companies & Distributors,53
+HII,Huntington Ingalls Industries,Industrials,1501585,Aerospace & Defense,54
+NDSN,Nordson Corporation,Industrials,72331,Industrial Machinery & Supplies & Components,55
+ALLE,Allegion,Industrials,1579241,Building Products,56
+SWK,Stanley Black & Decker,Industrials,93556,Industrial Machinery & Supplies & Components,57
+UBER,Uber,Industrials,1543151,Passenger Ground Transportation,58
+LII,Lennox International,Industrials,1069202,Building Products,59
+CARR,Carrier Global,Industrials,1783180,Building Products,60
+RSG,Republic Services,Industrials,1060391,Environmental & Facilities Services,61
+TDG,TransDigm Group,Industrials,1260221,Aerospace & Defense,62
+VLTO,Veralto,Industrials,1967680,Environmental & Facilities Services,63
+VRT,Vertiv,Industrials,1674101,Electrical Components & Equipment,64
+JBHT,J.B. Hunt,Industrials,728535,Cargo Ground Transportation,65
+UNP,Union Pacific Corporation,Industrials,100885,Rail Transportation,66
+EMR,Emerson Electric,Industrials,32604,Electrical Components & Equipment,67
+GWW,W. W. Grainger,Industrials,277135,Industrial Machinery & Supplies & Components,68
+ODFL,Old Dominion,Industrials,878927,Cargo Ground Transportation,69
+PWR,Quanta Services,Industrials,1050915,Construction & Engineering,70
+MAS,Masco,Industrials,62996,Building Products,71
+BE,Bloom Energy,Industrials,1664703,Electrical Components & Equipment,72
+EXPD,Expeditors International,Industrials,746515,Air Freight & Logistics,73
+LDOS,Leidos,Industrials,1336920,Diversified Support Services,74
+PAYX,Paychex,Industrials,723531,Human Resource & Employment Services,75
+GNRC,Generac,Industrials,1474735,Heavy Electrical Equipment,76
+HONA,Honeywell Aerospace,Industrials,2089271,Aerospace & Defense,77
+EFX,Equifax,Industrials,33185,Research & Consulting Services,78
+WM,Waste Management,Industrials,823768,Environmental & Facilities Services,79
+WAB,Wabtec,Industrials,943452,Construction Machinery & Heavy Transportation Equipment,80
+INTU,Intuit,Information Technology,896878,Application Software,1
+LRCX,Lam Research,Information Technology,707549,Semiconductor Materials & Equipment,2
+JBL,Jabil,Information Technology,898293,Electronic Manufacturing Services,3
+AMD,Advanced Micro Devices,Information Technology,2488,Semiconductors,4
+AKAM,Akamai Technologies,Information Technology,1086222,Internet Services & Infrastructure,5
+CDNS,Cadence Design Systems,Information Technology,813672,Application Software,6
+WDAY,"Workday, Inc.",Information Technology,1327811,Application Software,7
+FICO,Fair Isaac,Information Technology,814547,Application Software,8
+MPWR,Monolithic Power Systems,Information Technology,1280452,Semiconductors,9
+NVDA,Nvidia,Information Technology,1045810,Semiconductors,10
+TXN,Texas Instruments,Information Technology,97476,Semiconductors,11
+TRMB,Trimble Inc.,Information Technology,864749,Application Software,12
+CIEN,Ciena,Information Technology,936395,Communications Equipment,13
+FLEX,Flex Ltd.,Information Technology,866374,Electronic Manufacturing Services,14
+TEL,TE Connectivity,Information Technology,1385157,Electronic Manufacturing Services,15
+OKTA,"Okta, Inc.",Information Technology,1660134,Application Software,16
+HPQ,HP Inc.,Information Technology,47217,"Technology Hardware, Storage & Peripherals",17
+MCHP,Microchip Technology,Information Technology,827054,Semiconductors,18
+AVGO,Broadcom,Information Technology,1730168,Semiconductors,19
+ROP,Roper Technologies,Information Technology,882835,Electronic Equipment & Instruments,20
+DDOG,Datadog,Information Technology,1561550,Application Software,21
+NTAP,NetApp,Information Technology,1002047,"Technology Hardware, Storage & Peripherals",22
+WDC,Western Digital,Information Technology,106040,"Technology Hardware, Storage & Peripherals",23
+INTC,Intel,Information Technology,50863,Semiconductors,24
+ANET,Arista Networks,Information Technology,1596532,Communications Equipment,25
+MU,Micron Technology,Information Technology,723125,Semiconductors,26
+APH,Amphenol,Information Technology,820313,Electronic Components,27
+SNPS,Synopsys,Information Technology,883241,Application Software,28
+FSLR,First Solar,Information Technology,1274494,Semiconductors,29
+CTSH,Cognizant,Information Technology,1058290,IT Consulting & Other Services,30
+PLTR,Palantir Technologies,Information Technology,1321655,Application Software,31
+P,Everpure,Information Technology,1474432,"Technology Hardware, Storage & Peripherals",32
+ADBE,Adobe Inc.,Information Technology,796343,Application Software,33
+ORCL,Oracle Corporation,Information Technology,1341439,Application Software,34
+CSCO,Cisco,Information Technology,858877,Communications Equipment,35
+CRM,Salesforce,Information Technology,1108524,Application Software,36
+NXPI,NXP Semiconductors,Information Technology,1413447,Semiconductors,37
+ZBRA,Zebra Technologies,Information Technology,877212,Electronic Equipment & Instruments,38
+IT,Gartner,Information Technology,749251,IT Consulting & Other Services,39
+ADSK,Autodesk,Information Technology,769397,Application Software,40
+FFIV,"F5, Inc.",Information Technology,1048695,Communications Equipment,41
+ON,ON Semiconductor,Information Technology,1097864,Semiconductors,42
+STX,Seagate Technology,Information Technology,1137789,"Technology Hardware, Storage & Peripherals",43
+IBM,IBM,Information Technology,51143,IT Consulting & Other Services,44
+SNDK,Sandisk,Information Technology,2023554,"Technology Hardware, Storage & Peripherals",45
+MSFT,Microsoft,Information Technology,789019,Systems Software,46
+FTNT,Fortinet,Information Technology,1262039,Systems Software,47
+GEN,Gen Digital,Information Technology,849399,Systems Software,48
+GDDY,GoDaddy,Information Technology,1609711,Internet Services & Infrastructure,49
+HPE,Hewlett Packard Enterprise,Information Technology,1645590,"Technology Hardware, Storage & Peripherals",50
+PANW,Palo Alto Networks,Information Technology,1327567,Systems Software,51
+SMCI,Supermicro,Information Technology,1375365,"Technology Hardware, Storage & Peripherals",52
+GLW,Corning Inc.,Information Technology,24741,Electronic Components,53
+CDW,CDW Corporation,Information Technology,1402057,Technology Distributors,54
+TWLO,Twilio,Information Technology,1447669,Systems Software,55
+KLAC,KLA Corporation,Information Technology,319201,Semiconductor Materials & Equipment,56
+PTC,PTC Inc.,Information Technology,857005,Application Software,57
+ADI,Analog Devices,Information Technology,6281,Semiconductors,58
+SWKS,Skyworks Solutions,Information Technology,4127,Semiconductors,59
+TDY,Teledyne Technologies,Information Technology,1094285,Electronic Equipment & Instruments,60
+CRWD,CrowdStrike,Information Technology,1535527,Systems Software,61
+KEYS,Keysight Technologies,Information Technology,1601046,Electronic Equipment & Instruments,62
+MSI,Motorola Solutions,Information Technology,68505,Communications Equipment,63
+TYL,Tyler Technologies,Information Technology,860731,Application Software,64
+COHR,Coherent Corp.,Information Technology,820318,Electronic Components,65
+NOW,ServiceNow,Information Technology,1373715,Systems Software,66
+LITE,Lumentum,Information Technology,1633978,Communications Equipment,67
+AMAT,Applied Materials,Information Technology,6951,Semiconductor Materials & Equipment,68
+QCOM,Qualcomm,Information Technology,804328,Semiconductors,69
+Q,Qnity Electronics,Information Technology,2058873,Semiconductor Materials & Equipment,70
+AAPL,Apple Inc.,Information Technology,320193,"Technology Hardware, Storage & Peripherals",71
+TER,Teradyne,Information Technology,97210,Semiconductor Materials & Equipment,72
+VRSN,Verisign,Information Technology,1014473,Internet Services & Infrastructure,73
+DELL,Dell Technologies,Information Technology,1571996,"Technology Hardware, Storage & Peripherals",74
+MRVL,Marvell Technology,Information Technology,1835632,Semiconductors,75
+ACN,Accenture,Information Technology,1467373,IT Consulting & Other Services,76
+STLD,Steel Dynamics,Materials,1022671,Steel,1
+IFF,International Flavors & Fragrances,Materials,51253,Specialty Chemicals,2
+MLM,Martin Marietta Materials,Materials,916076,Construction Materials,3
+AMCR,Amcor,Materials,1748790,Paper & Plastic Packaging Products & Materials,4
+MOS,Mosaic Company (The),Materials,1285785,Fertilizers & Agricultural Chemicals,5
+SW,Smurfit Westrock,Materials,2005951,Paper & Plastic Packaging Products & Materials,6
+AVY,Avery Dennison,Materials,8818,Paper & Plastic Packaging Products & Materials,7
+LYB,LyondellBasell,Materials,1489393,Specialty Chemicals,8
+APD,Air Products,Materials,2969,Industrial Gases,9
+ALB,Albemarle Corporation,Materials,915913,Specialty Chemicals,10
+NUE,Nucor,Materials,73309,Steel,11
+ECL,Ecolab,Materials,31462,Specialty Chemicals,12
+BALL,Ball Corporation,Materials,9389,"Metal, Glass & Plastic Containers",13
+PPG,PPG Industries,Materials,79879,Specialty Chemicals,14
+CF,CF Industries,Materials,1324404,Fertilizers & Agricultural Chemicals,15
+VMC,Vulcan Materials Company,Materials,1396009,Construction Materials,16
+CRH,CRH plc,Materials,849395,Construction Materials,17
+SHW,Sherwin-Williams,Materials,89800,Specialty Chemicals,18
+FCX,Freeport-McMoRan,Materials,831259,Copper,19
+NEM,Newmont,Materials,1164727,Gold,20
+LIN,Linde plc,Materials,1707925,Industrial Gases,21
+DOW,Dow Inc.,Materials,1751788,Commodity Chemicals,22
+PKG,Packaging Corporation of America,Materials,75677,Paper & Plastic Packaging Products & Materials,23
+IP,International Paper,Materials,51434,Paper & Plastic Packaging Products & Materials,24
+AEE,Ameren,Utilities,1002910,Multi-Utilities,1
+NEE,NextEra Energy,Utilities,753308,Multi-Utilities,2
+AEP,American Electric Power,Utilities,4904,Electric Utilities,3
+SO,Southern Company,Utilities,92122,Electric Utilities,4
+CMS,CMS Energy,Utilities,811156,Multi-Utilities,5
+DUK,Duke Energy,Utilities,1326160,Electric Utilities,6
+ED,Consolidated Edison,Utilities,1047862,Multi-Utilities,7
+ETR,Entergy,Utilities,65984,Electric Utilities,8
+EIX,Edison International,Utilities,827052,Electric Utilities,9
+CEG,Constellation Energy,Utilities,1868275,Electric Utilities,10
+EVRG,Evergy,Utilities,1711269,Electric Utilities,11
+LNT,Alliant Energy,Utilities,352541,Electric Utilities,12
+SRE,Sempra,Utilities,1032208,Multi-Utilities,13
+ATO,Atmos Energy,Utilities,731802,Gas Utilities,14
+PNW,Pinnacle West Capital,Utilities,764622,Multi-Utilities,15
+PPL,PPL Corporation,Utilities,922224,Electric Utilities,16
+EXC,Exelon,Utilities,1109357,Electric Utilities,17
+D,Dominion Energy,Utilities,715957,Multi-Utilities,18
+FE,FirstEnergy,Utilities,1031296,Electric Utilities,19
+PCG,PG&E Corporation,Utilities,1004980,Multi-Utilities,20
+AWK,American Water Works,Utilities,1410636,Water Utilities,21
+DTE,DTE Energy,Utilities,936340,Multi-Utilities,22
+NRG,NRG Energy,Utilities,1013871,Independent Power Producers & Energy Traders,23
+NI,NiSource,Utilities,1111711,Multi-Utilities,24
+CNP,CenterPoint Energy,Utilities,1130310,Multi-Utilities,25
+PEG,Public Service Enterprise Group,Utilities,788784,Electric Utilities,26
+WEC,WEC Energy Group,Utilities,783325,Electric Utilities,27
+ES,Eversource Energy,Utilities,72741,Electric Utilities,28
+VST,Vistra Corp.,Utilities,1692819,Electric Utilities,29
+XEL,Xcel Energy,Utilities,72903,Multi-Utilities,30
+AES,AES Corporation,Utilities,874761,Independent Power Producers & Energy Traders,31

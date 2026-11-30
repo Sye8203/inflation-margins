@@ -13,16 +13,18 @@
 #      company's SEC CIK and GICS sector).
 #   2. Exclude Financials and Real Estate: operating income and revenue are not
 #      comparable for banks, insurers and REITs.
-#   3. Within each of the remaining 9 sectors, draw 10 candidates in random order
-#      (fixed seed). The first 4 candidates in each sector that pass the DATA
-#      eligibility test (script 08) are used; a company that fails is replaced by
-#      the next candidate in that sector's draw order.
+#   3. Within each of the remaining 9 sectors, place ALL companies in random order
+#      (fixed seed). The first 4 companies in each sector that pass the DATA
+#      eligibility test (script 08) and the comparability rule are used; a company
+#      that fails is replaced by the next one in that sector's order.
 #   4. DATA eligibility = reports operating income and a revenue tag with a value
 #      for every quarter from 2018 onward. It never depends on margin levels or
 #      on the direction of margin changes.
-#   5. Special situations found later (for example large government grants booked
-#      inside operating income, as at Delta) are handled by the same documented
-#      exclusion rule for every company, with the filing cited.
+#   5. Comparability: a company is excluded if its filings show that operating income
+#      in the 2019 baseline or the surge window was materially affected by government
+#      pandemic support recognized inside operating income (more than 10% of that
+#      period's operating income), or that it suspended most operations during part
+#      of the surge window. Each exclusion is logged with its filing source.
 #
 # KNOWN LIMITS (state them in the README)
 #   * Survivorship: today's index members survived to today, so firms that failed
@@ -53,27 +55,45 @@ page <- request(url) |> req_user_agent(SEC_UA) |> req_perform() |> resp_body_htm
 sp500 <- page |> html_elements("table.wikitable") |> pluck(1) |> html_table()
 
 # Column names have changed over the years, so check the ones we rely on.
-stopifnot(all(c("Symbol", "Security", "GICS Sector", "CIK") %in% names(sp500)))
+stopifnot(all(c("Symbol", "Security", "GICS Sector", "CIK", "GICS Sub-Industry") %in% names(sp500)))
 
 
 # ---- 2. Tidy the universe -----------------------------------------------------
 # Three companies list two share classes, so one company can appear twice;
-# keep one row per CIK. Then drop Financials and Real Estate (rule 2).
+# keep one row per CIK. Then drop Financials and Real Estate (rule 2) and the
+# pandemic-disrupted industries (rule 5).
 
 universe <- sp500 |>
   transmute(ticker = Symbol, name = Security,
-            sector = `GICS Sector`, cik = as.integer(CIK)) |>
+            sector = `GICS Sector`, cik = as.integer(CIK),
+            sub_industry = `GICS Sub-Industry`) |>
   distinct(cik, .keep_all = TRUE)
 
 write_csv(universe, paste0("data/raw/sp500_constituents_", Sys.Date(), ".csv"))
 
-eligible_universe <- universe |> filter(!sector %in% c("Financials", "Real Estate"))
+# Industries shut down or heavily disrupted by the pandemic. Excluded on industry
+# grounds alone, before any financial data is seen (see README).
+pandemic_disrupted <- "Airlines|Cruise|Casinos|Leisure Facilities"
+
+eligible_universe <- universe |>
+  filter(!sector %in% c("Financials", "Real Estate"),
+         !str_detect(sub_industry, pandemic_disrupted))
+
+# Check exactly which industries and companies this removes
+universe |>
+  filter(str_detect(sub_industry, pandemic_disrupted)) |>
+  count(sub_industry)
 
 count(universe, sector)             # sanity check: 11 sectors, roughly 500 companies
 nrow(universe)
 
 
 # ---- 3. The random draw (rule 3) ----------------------------------------------
+# Every eligible company is placed in random order within its sector. Later, the
+# first 4 per sector that pass the data-eligibility and comparability tests are
+# used; a failing company is replaced by the next one in that sector's order.
+# Ordering ALL companies (not just 10) means a sector can never run out of
+# replacements.
 # The seed is fixed and recorded so the draw can be reproduced from the saved
 # snapshot. Do NOT re-run with a different seed after looking at any results.
 
@@ -82,12 +102,12 @@ set.seed(SEED)
 
 candidates <- eligible_universe |>
   group_by(sector) |>
-  slice_sample(n = 10) |>
+  slice_sample(prop = 1) |>
   mutate(draw_order = row_number()) |>
   ungroup() |>
   arrange(sector, draw_order)
 
-print(candidates, n = Inf)
+print(candidates |> filter(draw_order <= 6), n = Inf)
 count(candidates, sector)           # expect 9 sectors x 10 candidates
 
 write_csv(candidates, "data/clean/sample_candidates.csv")

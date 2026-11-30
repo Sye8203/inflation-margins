@@ -110,16 +110,40 @@ government shutdown, so year-over-year inflation is undefined for October 2025 a
 Source: https://www.bls.gov/cpi/additional-resources/2025-federal-government-shutdown-impact-cpi-faq.htm
 
 ## Sample selection
-*(In progress: this rule is written down before margins are calculated for the new companies.)*
-Universe: current S&P 500 constituents, excluding Financials and Real Estate. Within each of
-the 9 remaining sectors, 10 candidates are drawn at random (seed 20261130); the first 4 per
-sector with complete quarterly data from 2018 onward are used, and a failing company is
-replaced by the next candidate in the draw. Eligibility never depends on margin levels or
-changes. The draw is in `data/clean/sample_candidates.csv`.
+*(In progress: this rule is written down before margins are calculated for the sample companies.)*
+
+**Universe:** current S&P 500 constituents (Wikipedia list, with SEC CIK, GICS sector and
+sub-industry). Excluded before the draw:
+- Financials and Real Estate, where operating income and revenue are not comparable.
+- Industries shut down or heavily disrupted by the pandemic, by GICS sub-industry:
+  airlines, cruise lines, casinos, and leisure facilities. This is an industry-level rule,
+  fixed before any financial data was seen.
+
+**Draw:** within each of the 9 remaining sectors, all companies are placed in random order
+(seed 20261130). The first 4 per sector that pass the data-eligibility test are used; a
+company that fails is replaced by the next one in that sector's order. Eligibility never
+depends on margin levels or on how margins changed.
+
+**Data-eligibility test:** the company reports operating income and one of the revenue tags
+in the fallback list, with a value (reported or derived) for every fiscal quarter ending from
+2018-01-01 to the latest filing. Companies listed or created after 2018 therefore fail.
+
+**Other rules:** one-off charges are not grounds for exclusion; verified ones are adjusted
+and logged. The four development companies (Walmart, P&G, Home Depot, Apple) enter the
+sample only if the draw selects them. Sectors are equally weighted (4 companies each), not
+weighted by size.
+
+**History of the draw:** earlier versions (10 candidates per sector, then all companies per
+sector without the industry exclusion) were replaced before any SEC data was pulled for the
+sample companies. The final draw is in `data/clean/sample_candidates.csv`, and the universe
+snapshot is in `data/raw/sp500_constituents_<date>.csv`.
 
 ## Limitations
 - Four companies cannot answer the question; findings are withheld until the full sample is built.
-- Survivorship: only today's index members are in the universe.
+- Survivorship: only today's index members are in the universe, and companies listed after
+  2018 fail the data-eligibility test.
+- Airlines, cruise lines, casinos and leisure facilities are excluded, so results do not cover
+  them. Other pandemic-affected firms that remain (for example live entertainment) are included.
 - Index membership skews toward large companies.
 - Walmart also recorded about $0.8B of restructuring charges in fiscal 2023 (Walmart
   International segment). This is below the screening threshold and is not adjusted.
