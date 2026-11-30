@@ -1,0 +1,15 @@
+ticker,name,sector,sub_industry,cik
+ABNB,Airbnb,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",1559720
+BKNG,Booking Holdings,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",1075531
+CCL,Carnival Corporation,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",815097
+DAL,Delta Air Lines,Industrials,Passenger Airlines,27904
+EXPE,Expedia Group,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",1324424
+HLT,Hilton Worldwide,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",1585689
+LVS,Las Vegas Sands,Consumer Discretionary,Casinos & Gaming,1300514
+MAR,Marriott International,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",1048286
+MGM,MGM Resorts,Consumer Discretionary,Casinos & Gaming,789570
+NCLH,Norwegian Cruise Line Holdings,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",1513761
+RCL,Royal Caribbean Group,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",884887
+LUV,Southwest Airlines,Industrials,Passenger Airlines,92380
+UAL,United Airlines Holdings,Industrials,Passenger Airlines,100517
+WYNN,Wynn Resorts,Consumer Discretionary,Casinos & Gaming,1174922

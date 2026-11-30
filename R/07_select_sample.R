@@ -20,11 +20,11 @@
 #   4. DATA eligibility = reports operating income and a revenue tag with a value
 #      for every quarter from 2018 onward. It never depends on margin levels or
 #      on the direction of margin changes.
-#   5. Comparability: a company is excluded if its filings show that operating income
-#      in the 2019 baseline or the surge window was materially affected by government
-#      pandemic support recognized inside operating income (more than 10% of that
-#      period's operating income), or that it suspended most operations during part
-#      of the surge window. Each exclusion is logged with its filing source.
+#   5. Comparability: companies in GICS sub-industries shut down or heavily disrupted
+#      by the pandemic (airlines, cruise lines and hotels, casinos, leisure
+#      facilities) are excluded on industry grounds before any financial data is
+#      seen. Other one-off charges are not grounds for exclusion; verified ones are
+#      adjusted and logged.
 #
 # KNOWN LIMITS (state them in the README)
 #   * Survivorship: today's index members survived to today, so firms that failed
@@ -71,18 +71,23 @@ universe <- sp500 |>
 
 write_csv(universe, paste0("data/raw/sp500_constituents_", Sys.Date(), ".csv"))
 
-# Industries shut down or heavily disrupted by the pandemic. Excluded on industry
-# grounds alone, before any financial data is seen (see README).
-pandemic_disrupted <- "Airlines|Cruise|Casinos|Leisure Facilities"
+# Industries shut down or heavily disrupted by the pandemic, matched by exact GICS
+# sub-industry name. Excluded on industry grounds alone, before any financial data
+# is seen (see README).
+pandemic_disrupted <- c("Passenger Airlines",
+                        "Hotels, Resorts & Cruise Lines",
+                        "Casinos & Gaming")
 
 eligible_universe <- universe |>
   filter(!sector %in% c("Financials", "Real Estate"),
-         !str_detect(sub_industry, pandemic_disrupted))
+         !sub_industry %in% pandemic_disrupted)
 
-# Check exactly which industries and companies this removes
-universe |>
-  filter(str_detect(sub_industry, pandemic_disrupted)) |>
-  count(sub_industry)
+# Log exactly which companies this removes
+excluded_by_industry <- universe |>
+  filter(sub_industry %in% pandemic_disrupted) |>
+  select(ticker, name, sector, sub_industry, cik)
+print(excluded_by_industry, n = Inf)
+write_csv(excluded_by_industry, "data/clean/excluded_by_industry.csv")
 
 count(universe, sector)             # sanity check: 11 sectors, roughly 500 companies
 nrow(universe)

@@ -115,10 +115,12 @@ Source: https://www.bls.gov/cpi/additional-resources/2025-federal-government-shu
 **Universe:** current S&P 500 constituents (Wikipedia list, with SEC CIK, GICS sector and
 sub-industry). Excluded before the draw:
 - Financials and Real Estate, where operating income and revenue are not comparable.
-- Industries shut down or heavily disrupted by the pandemic, by GICS sub-industry:
-  airlines, cruise lines, casinos, and leisure facilities. This is an industry-level rule,
-  fixed before any financial data was seen.
-
+- Industries shut down or heavily disrupted by the pandemic, by exact GICS sub-industry:
+  Passenger Airlines, Casinos & Gaming, and Hotels, Resorts & Cruise Lines (which also
+  includes hotel chains and online travel platforms). 14 companies are removed this way
+  (listed in `data/clean/excluded_by_industry.csv`). This is an industry-level rule, fixed
+  before any financial data was seen.
+  
 **Draw:** within each of the 9 remaining sectors, all companies are placed in random order
 (seed 20261130). The first 4 per sector that pass the data-eligibility test are used; a
 company that fails is replaced by the next one in that sector's order. Eligibility never
@@ -142,8 +144,9 @@ snapshot is in `data/raw/sp500_constituents_<date>.csv`.
 - Four companies cannot answer the question; findings are withheld until the full sample is built.
 - Survivorship: only today's index members are in the universe, and companies listed after
   2018 fail the data-eligibility test.
-- Airlines, cruise lines, casinos and leisure facilities are excluded, so results do not cover
-  them. Other pandemic-affected firms that remain (for example live entertainment) are included.
+- Airlines, casinos and gaming, and hotels, resorts and cruise lines (including online
+  travel) are excluded, so results do not cover them. Other pandemic-affected firms that
+  remain (for example live entertainment) are included.
 - Index membership skews toward large companies.
 - Walmart also recorded about $0.8B of restructuring charges in fiscal 2023 (Walmart
   International segment). This is below the screening threshold and is not adjusted.
