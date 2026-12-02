@@ -5,3 +5,4 @@
 .Renviron
 *.nb.html
 *.knit.md
+data/raw/sec/
