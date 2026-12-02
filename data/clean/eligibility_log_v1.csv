@@ -1,0 +1,79 @@
+ticker,name,sector,sub_industry,cik,draw_order,status,detail,rev_tag,rev_tag_spread,n_quarters,first_end,last_end
+CHTR,Charter Communications,Communication Services,Cable & Satellite,1091667,1,eligible,NA,Revenues,1,35,2018-03-31,2026-09-30
+DIS,Walt Disney Company (The),Communication Services,Movies & Entertainment,1744489,2,eligible,NA,Revenues,1,35,2018-03-31,2026-10-03
+RDDT,Reddit,Communication Services,Interactive Media & Services,1713445,3,incomplete_quarters,"2023-03-31 to 2026-09-30, 15 quarters, gaps 90-92 days",NA,NA,NA,NA,NA
+TTWO,Take-Two Interactive,Communication Services,Interactive Home Entertainment,946581,4,eligible,NA,RevenueFromContractWithCustomerExcludingAssessedTax,1,35,2018-03-31,2026-09-30
+GOOGL,Alphabet Inc. (Class A),Communication Services,Interactive Media & Services,1652044,5,incomplete_quarters,"2018-03-31 to 2025-03-31, 29 quarters, gaps 90-92 days",NA,NA,NA,NA,NA
+T,AT&T,Communication Services,Integrated Telecommunication Services,732717,6,eligible,NA,Revenues,1,35,2018-03-31,2026-09-30
+GPC,Genuine Parts Company,Consumer Discretionary,Distributors,40987,1,no_operating_income,NA,NA,NA,NA,NA,NA
+ORLY,O'Reilly Automotive,Consumer Discretionary,Automotive Retail,898173,2,eligible,NA,RevenueFromContractWithCustomerExcludingAssessedTax,1,35,2018-03-31,2026-09-30
+EBAY,eBay Inc.,Consumer Discretionary,Broadline Retail,1065088,3,eligible,NA,RevenueFromContractWithCustomerExcludingAssessedTax,1,35,2018-03-31,2026-09-30
+YUM,Yum! Brands,Consumer Discretionary,Restaurants,1041061,4,eligible,NA,Revenues,1,35,2018-03-31,2026-09-30
+LEN,Lennar,Consumer Discretionary,Homebuilding,920760,5,no_operating_income,NA,NA,NA,NA,NA,NA
+F,Ford Motor Company,Consumer Discretionary,Automobile Manufacturers,37996,6,incomplete_quarters,"2018-09-30 to 2026-09-30, 32 quarters, gaps 90-182 days",NA,NA,NA,NA,NA
+DPZ,Domino's,Consumer Discretionary,Restaurants,1286681,7,incomplete_quarters,"2018-03-25 to 2026-09-06, 35 quarters, gaps 84-119 days",NA,NA,NA,NA,NA
+TJX,TJX Companies,Consumer Discretionary,Apparel Retail,109198,8,no_operating_income,NA,NA,NA,NA,NA,NA
+NKE,"Nike, Inc.",Consumer Discretionary,"Apparel, Accessories & Luxury Goods",320187,9,no_operating_income,NA,NA,NA,NA,NA,NA
+HD,Home Depot (The),Consumer Discretionary,Home Improvement Retail,354950,10,eligible,NA,RevenueFromContractWithCustomerExcludingAssessedTax,1,36,2018-01-28,2026-11-01
+CASY,Casey's,Consumer Staples,Food Retail,726958,1,no_operating_income,NA,NA,NA,NA,NA,NA
+MNST,Monster Beverage,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,865752,2,eligible,NA,RevenueFromContractWithCustomerExcludingAssessedTax,1,35,2018-03-31,2026-09-30
+HRL,Hormel Foods,Consumer Staples,Packaged Foods & Meats,48465,3,no_revenue_tag,NA,NA,NA,NA,NA,NA
+KHC,Kraft Heinz,Consumer Staples,Packaged Foods & Meats,1637459,4,no_revenue_tag,NA,NA,NA,NA,NA,NA
+KDP,Keurig Dr Pepper,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,1418135,5,eligible,NA,RevenueFromContractWithCustomerExcludingAssessedTax,1,35,2018-03-31,2026-09-30
+EL,Estée Lauder Companies (The),Consumer Staples,Personal Care Products,1001250,6,eligible,NA,RevenueFromContractWithCustomerExcludingAssessedTax,1,35,2018-03-31,2026-09-30
+KMB,Kimberly-Clark,Consumer Staples,Household Products,55785,7,eligible,NA,Revenues,1,35,2018-03-31,2026-09-30
+EOG,EOG Resources,Energy,Oil & Gas Exploration & Production,821189,1,eligible,NA,Revenues,1,35,2018-03-31,2026-09-30
+HAL,Halliburton,Energy,Oil & Gas Equipment & Services,45012,2,no_revenue_tag,NA,NA,NA,NA,NA,NA
+SLB,Schlumberger,Energy,Oil & Gas Equipment & Services,87347,3,no_operating_income,NA,NA,NA,NA,NA,NA
+PSX,Phillips 66,Energy,Oil & Gas Refining & Marketing,1534701,4,no_operating_income,NA,NA,NA,NA,NA,NA
+TPL,Texas Pacific Land Corporation,Energy,Oil & Gas Exploration & Production,1811074,5,incomplete_quarters,"2020-03-31 to 2026-09-30, 27 quarters, gaps 90-92 days",NA,NA,NA,NA,NA
+BKR,Baker Hughes,Energy,Oil & Gas Equipment & Services,1701605,6,no_operating_income,NA,NA,NA,NA,NA,NA
+WMB,Williams Companies,Energy,Oil & Gas Storage & Transportation,107263,7,eligible,NA,RevenueFromContractWithCustomerExcludingAssessedTax,1.1977674244812648,34,2018-03-31,2026-06-30
+CVX,Chevron Corporation,Energy,Integrated Oil & Gas,93410,8,no_operating_income,NA,NA,NA,NA,NA,NA
+EQT,EQT Corporation,Energy,Oil & Gas Exploration & Production,33213,9,eligible,NA,Revenues,1,35,2018-03-31,2026-09-30
+EXE,Expand Energy,Energy,Oil & Gas Exploration & Production,895126,10,incomplete_quarters,"2018-03-31 to 2026-09-30, 33 quarters, gaps 90-182 days",NA,NA,NA,NA,NA
+APA,APA Corporation,Energy,Oil & Gas Exploration & Production,1841666,11,no_revenue_tag,NA,NA,NA,NA,NA,NA
+TRGP,Targa Resources,Energy,Oil & Gas Storage & Transportation,1389170,12,eligible,NA,Revenues,1,35,2018-03-31,2026-09-30
+GEHC,GE HealthCare,Health Care,Health Care Equipment,1932393,1,incomplete_quarters,"2022-03-31 to 2026-09-30, 19 quarters, gaps 90-92 days",NA,NA,NA,NA,NA
+WAT,Waters Corporation,Health Care,Life Sciences Tools & Services,1000697,2,incomplete_quarters,"2018-03-31 to 2026-10-03, 56 quarters, gaps 1-94 days",NA,NA,NA,NA,NA
+CAH,Cardinal Health,Health Care,Health Care Distributors,721371,3,incomplete_quarters,"2018-03-31 to 2026-09-30, 33 quarters, gaps 90-273 days",NA,NA,NA,NA,NA
+ABT,Abbott Laboratories,Health Care,Health Care Equipment,1800,4,eligible,NA,RevenueFromContractWithCustomerExcludingAssessedTax,1,35,2018-03-31,2026-09-30
+ISRG,Intuitive Surgical,Health Care,Health Care Equipment,1035267,5,eligible,NA,RevenueFromContractWithCustomerExcludingAssessedTax,1,35,2018-03-31,2026-09-30
+EW,Edwards Lifesciences,Health Care,Health Care Equipment,1099800,6,eligible,NA,RevenueFromContractWithCustomerExcludingAssessedTax,1,35,2018-03-31,2026-09-30
+ILMN,"Illumina, Inc.",Health Care,Life Sciences Tools & Services,1110803,7,eligible,NA,RevenueFromContractWithCustomerExcludingAssessedTax,1,35,2018-04-01,2026-09-27
+AOS,A. O. Smith,Industrials,Building Products,91142,1,eligible,NA,RevenueFromContractWithCustomerExcludingAssessedTax,1,35,2018-03-31,2026-09-30
+MMM,3M,Industrials,Industrial Conglomerates,66740,2,eligible,NA,Revenues,1,35,2018-03-31,2026-09-30
+GD,General Dynamics,Industrials,Aerospace & Defense,40533,3,eligible,NA,RevenueFromContractWithCustomerExcludingAssessedTax,1,35,2018-04-01,2026-10-04
+VRSK,Verisk Analytics,Industrials,Research & Consulting Services,1442145,4,incomplete_quarters,"2018-03-31 to 2026-09-30, 34 quarters, gaps 90-182 days",NA,NA,NA,NA,NA
+HUBB,Hubbell Incorporated,Industrials,Industrial Machinery & Supplies & Components,48898,5,eligible,NA,RevenueFromContractWithCustomerExcludingAssessedTax,1,35,2018-03-31,2026-09-30
+INTU,Intuit,Information Technology,Application Software,896878,1,incomplete_quarters,"2018-01-31 to 2026-10-31, 35 quarters, gaps 89-184 days",NA,NA,NA,NA,NA
+LRCX,Lam Research,Information Technology,Semiconductor Materials & Equipment,707549,2,eligible,NA,RevenueFromContractWithCustomerExcludingAssessedTax,1,35,2018-03-25,2026-09-27
+JBL,Jabil,Information Technology,Electronic Manufacturing Services,898293,3,eligible,NA,RevenueFromContractWithCustomerExcludingAssessedTax,1,35,2018-02-28,2026-08-31
+AMD,Advanced Micro Devices,Information Technology,Semiconductors,2488,4,eligible,NA,RevenueFromContractWithCustomerExcludingAssessedTax,1,35,2018-03-31,2026-09-26
+AKAM,Akamai Technologies,Information Technology,Internet Services & Infrastructure,1086222,5,no_revenue_tag,NA,NA,NA,NA,NA,NA
+CDNS,Cadence Design Systems,Information Technology,Application Software,813672,6,eligible,NA,RevenueFromContractWithCustomerExcludingAssessedTax,1,35,2018-03-31,2026-09-30
+STLD,Steel Dynamics,Materials,Steel,1022671,1,incomplete_quarters,"2018-06-30 to 2026-09-30, 33 quarters, gaps 90-182 days",NA,NA,NA,NA,NA
+IFF,International Flavors & Fragrances,Materials,Specialty Chemicals,51253,2,incomplete_quarters,"2018-06-30 to 2026-09-30, 33 quarters, gaps 90-182 days",NA,NA,NA,NA,NA
+MLM,Martin Marietta Materials,Materials,Construction Materials,916076,3,eligible,NA,RevenueFromContractWithCustomerExcludingAssessedTax,1,35,2018-03-31,2026-09-30
+AMCR,Amcor,Materials,Paper & Plastic Packaging Products & Materials,1748790,4,incomplete_quarters,"2018-09-30 to 2026-09-30, 33 quarters, gaps 90-92 days",NA,NA,NA,NA,NA
+MOS,Mosaic Company (The),Materials,Fertilizers & Agricultural Chemicals,1285785,5,incomplete_quarters,"2019-03-31 to 2026-09-30, 31 quarters, gaps 90-92 days",NA,NA,NA,NA,NA
+SW,Smurfit Westrock,Materials,Paper & Plastic Packaging Products & Materials,2005951,6,incomplete_quarters,"2023-09-30 to 2026-09-30, 12 quarters, gaps 90-183 days",NA,NA,NA,NA,NA
+AVY,Avery Dennison,Materials,Paper & Plastic Packaging Products & Materials,8818,7,no_operating_income,NA,NA,NA,NA,NA,NA
+LYB,LyondellBasell,Materials,Specialty Chemicals,1489393,8,eligible,NA,Revenues,1.0077345002819706,35,2018-03-31,2026-09-30
+APD,Air Products,Materials,Industrial Gases,2969,9,eligible,NA,Revenues,1,35,2018-03-31,2026-09-30
+ALB,Albemarle Corporation,Materials,Specialty Chemicals,915913,10,eligible,NA,Revenues,1,35,2018-03-31,2026-09-30
+AEE,Ameren,Utilities,Multi-Utilities,1002910,1,eligible,NA,Revenues,1,34,2018-03-31,2026-06-30
+NEE,NextEra Energy,Utilities,Multi-Utilities,753308,2,no_revenue_tag,NA,NA,NA,NA,NA,NA
+AEP,American Electric Power,Utilities,Electric Utilities,4904,3,incomplete_quarters,"2018-03-31 to 2026-03-31, 33 quarters, gaps 90-92 days",NA,NA,NA,NA,NA
+SO,Southern Company,Utilities,Electric Utilities,92122,4,incomplete_quarters,"2018-03-31 to 2026-03-31, 33 quarters, gaps 90-92 days",NA,NA,NA,NA,NA
+CMS,CMS Energy,Utilities,Multi-Utilities,811156,5,eligible,NA,Revenues,1.0360056213352287,34,2018-03-31,2026-06-30
+DUK,Duke Energy,Utilities,Electric Utilities,1326160,6,no_revenue_tag,NA,NA,NA,NA,NA,NA
+ED,Consolidated Edison,Utilities,Multi-Utilities,1047862,7,incomplete_quarters,"2018-03-31 to 2026-09-30, 34 quarters, gaps 90-183 days",NA,NA,NA,NA,NA
+ETR,Entergy,Utilities,Electric Utilities,65984,8,incomplete_quarters,"2018-03-31 to 2026-03-31, 12 quarters, gaps 90-1918 days",NA,NA,NA,NA,NA
+EIX,Edison International,Utilities,Electric Utilities,827052,9,incomplete_quarters,"2018-03-31 to 2026-09-30, 34 quarters, gaps 90-183 days",NA,NA,NA,NA,NA
+CEG,Constellation Energy,Utilities,Electric Utilities,1868275,10,incomplete_quarters,"2021-03-31 to 2026-06-30, 22 quarters, gaps 90-92 days",NA,NA,NA,NA,NA
+EVRG,Evergy,Utilities,Electric Utilities,1711269,11,incomplete_quarters,"2018-03-31 to 2026-03-31, 33 quarters, gaps 90-92 days",NA,NA,NA,NA,NA
+LNT,Alliant Energy,Utilities,Electric Utilities,352541,12,incomplete_quarters,"2018-03-31 to 2026-03-31, 33 quarters, gaps 90-92 days",NA,NA,NA,NA,NA
+SRE,Sempra,Utilities,Multi-Utilities,1032208,13,no_operating_income,NA,NA,NA,NA,NA,NA
+ATO,Atmos Energy,Utilities,Gas Utilities,731802,14,eligible,NA,Revenues,1,35,2018-03-31,2026-09-30
+PNW,Pinnacle West Capital,Utilities,Multi-Utilities,764622,15,eligible,NA,RevenueFromContractWithCustomerExcludingAssessedTax,1,35,2018-03-31,2026-09-30
