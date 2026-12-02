@@ -23,7 +23,7 @@ extract_tag <- function(facts, tag, unit = "USD") {
   if (is.null(x)) return(NULL)
   map(x, \(r) tibble(
     start = r$start %||% NA_character_, end = r$end,
-    val = r$val, form = r$form, fy = r$fy %||% NA,
+    val = as.numeric(r$val), form = r$form, fy = r$fy %||% NA,
     fp = r$fp %||% NA_character_, filed = r$filed,
     frame = r$frame %||% NA_character_
   )) |> list_rbind() |>
@@ -44,13 +44,16 @@ build_quarters <- function(d) {
   d <- d |>
     filter(!is.na(start)) |>
     mutate(days = as.integer(end - start)) |>
-    arrange(desc(filed)) |>
-    distinct(start, end, .keep_all = TRUE)        # latest filing wins
+    arrange(filed) |>                               # CHANGED: earliest filing first
+    distinct(start, end, .keep_all = TRUE)          # CHANGED: first-reported value wins
   
-  q <- d |> filter(days >= 80, days <= 100)       # 3-month periods
+  q <- d |> filter(days >= 80, days <= 100) |>      # 3-month periods
+    group_by(start) |>                              # CHANGED: one period per start date
+    slice_max(days, n = 1, with_ties = FALSE) |>    #          (drops the stray 80-day row)
+    ungroup()
   
-  a <- d |> filter(days >= 350, days <= 380) |>   # full fiscal years
-    distinct(end, .keep_all = TRUE)               # CHANGED: one annual row per year-end
+  a <- d |> filter(days >= 350, days <= 380) |>     # full fiscal years
+    distinct(end, .keep_all = TRUE)                 # earliest annual figure per year
   
   q4 <- map(seq_len(nrow(a)), \(i) {
     inside <- q |> filter(start >= a$start[i], end < a$end[i])
