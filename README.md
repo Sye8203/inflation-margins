@@ -140,6 +140,15 @@ sector without the industry exclusion) were replaced before any SEC data was pul
 sample companies. The final draw is in `data/clean/sample_candidates.csv`, and the universe
 snapshot is in `data/raw/sp500_constituents_<date>.csv`.
 
+**Amendment:** the first eligibility run rejected several companies because of limits in my
+extraction code, not missing data (revenue reported under tags not in my list, tags switched
+between filings, restated figures mixed with originals). Four changes were made after seeing
+which companies failed and before any margin of a sample company was examined: a wider revenue
+tag list, stitching revenue tags by quarter, a coverage test tied to the analysis window
+(continuous quarters from early 2018 through at least September 2023), and a no-missing-values
+requirement. The first run's log is kept in `data/clean/eligibility_log_v1.csv`. As a result the
+final sample differs from what the first run would have produced.
+
 ## Limitations
 - Four companies cannot answer the question; findings are withheld until the full sample is built.
 - Survivorship: only today's index members are in the universe, and companies listed after
@@ -156,7 +165,7 @@ snapshot is in `data/raw/sp500_constituents_<date>.csv`.
 
 ## AI models used
 - Claude (Anthropic): planning, code review, debugging and documentation drafting.
-  Exact model/version: *[fill in from the model selector before submitting]*
+  Exact model/version: *Sonnet 5.5 Medium*
 
 ## To do
 - [ ] Run the data-eligibility check and margin pipeline on the selected sample
