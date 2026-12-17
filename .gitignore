@@ -6,3 +6,6 @@
 *.nb.html
 *.knit.md
 data/raw/sec/
+T10YIE.Rmd
+T10YIE.R
+T10YIE.csv
